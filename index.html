@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Golden Motion — تجربة مجانية للحركة والمؤثرات البصرية.">
+  <title>Golden Motion | Reanimate Lab</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark">G</span><span>REANIMATE LAB</span></a>
+      <span class="status"><i></i> LIVE MOTION DEMO</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">MOTION STUDY / 001</p>
+      <div class="gold-line"></div>
+      <h1>GOLDEN<br><span>MOTION</span></h1>
+      <p class="subtitle">الحركة ليست زينة؛ إنها طريقة لإيصال الفكرة.</p>
+      <p class="description">تجربة تفاعلية للجزيئات الذهبية والإضاءة والحركة باستخدام HTML وCSS وJavaScript، مصممة لتعمل مباشرة في المتصفح.</p>
+      <div class="actions">
+        <button id="toggle" class="primary" type="button">إيقاف الحركة</button>
+        <button id="burst" class="secondary" type="button">إطلاق الجزيئات</button>
+      </div>
+      <div class="metrics">
+        <div><strong>2D</strong><span>Canvas</span></div>
+        <div><strong>60</strong><span>FPS target</span></div>
+        <div><strong>0</strong><span>Paid APIs</span></div>
+      </div>
+    </section>
+    <footer class="footer"><span>ANIMATION EXPERIMENT</span><span>BUILT FOR THE WEB</span></footer>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>
